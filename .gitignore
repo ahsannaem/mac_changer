@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+*.bin
+*.har
+*.log
+.env
+phase1-live-results.json
+docs/findings.md
